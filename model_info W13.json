@@ -1,0 +1,141 @@
+{
+  "k": 3,
+  "gamma": 1,
+  "seed": 42,
+  "n_init": 5,
+  "numeric_features": [
+    "tenure",
+    "MonthlyCharges",
+    "TotalCharges"
+  ],
+  "categorical_features": [
+    "gender",
+    "SeniorCitizen",
+    "Partner",
+    "Dependents",
+    "PhoneService",
+    "MultipleLines",
+    "InternetService",
+    "OnlineSecurity",
+    "OnlineBackup",
+    "DeviceProtection",
+    "TechSupport",
+    "StreamingTV",
+    "StreamingMovies",
+    "Contract",
+    "PaperlessBilling",
+    "PaymentMethod"
+  ],
+  "scaler_mean": [
+    32.421786120591584,
+    64.79820819112628,
+    2283.300440841866
+  ],
+  "scaler_scale": [
+    24.543514392682013,
+    30.083834589143024,
+    2266.610180714535
+  ],
+  "centroids": [
+    {
+      "numeric_scaled": [
+        -0.6403088635802047,
+        0.13077504978570909,
+        -0.5036062328292181
+      ],
+      "categorical": [
+        "Male",
+        "0",
+        "No",
+        "No",
+        "Yes",
+        "No",
+        "Fiber optic",
+        "No",
+        "No",
+        "No",
+        "No",
+        "No",
+        "No",
+        "Month-to-month",
+        "Yes",
+        "Electronic check"
+      ]
+    },
+    {
+      "numeric_scaled": [
+        1.0515675346278923,
+        0.8360435021138051,
+        1.2997089023914954
+      ],
+      "categorical": [
+        "Female",
+        "0",
+        "Yes",
+        "No",
+        "Yes",
+        "Yes",
+        "Fiber optic",
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes",
+        "Two year",
+        "Yes",
+        "Bank transfer (automatic)"
+      ]
+    },
+    {
+      "numeric_scaled": [
+        -0.06720360227740449,
+        -1.4439197424470438,
+        -0.7084908274998083
+      ],
+      "categorical": [
+        "Male",
+        "0",
+        "No",
+        "No",
+        "Yes",
+        "No",
+        "No",
+        "No internet service",
+        "No internet service",
+        "No internet service",
+        "No internet service",
+        "No internet service",
+        "No internet service",
+        "Two year",
+        "No",
+        "Mailed check"
+      ]
+    }
+  ],
+  "elbow": {
+    "k": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "cost": [
+      55425.4803203897,
+      40615.331013662326,
+      37370.9819497791,
+      35511.57020017788,
+      33215.578752475616,
+      31921.71525933403
+    ]
+  },
+  "final_cost": 40615.33101366233,
+  "silhouette": 0.249519842450211,
+  "pca_explained_variance": [
+    0.2855402030370056,
+    0.1894653238648302
+  ],
+  "risk_model_auc": 0.8448678485337341
+}
